@@ -1,0 +1,22 @@
+export const THEMES = [
+  "light",
+  "dark",
+  "cupcake",
+  "retro",
+  "valentine",
+  "garden",
+  "pastel",
+  "fantasy",
+  "wireframe",
+  "black",
+  "dracula",
+  "cmyk",
+  "autumn",
+  "acid",
+  "lemonade",
+  "night",
+  "winter",
+  "dim",
+  "nord",
+  "sunset"
+];
